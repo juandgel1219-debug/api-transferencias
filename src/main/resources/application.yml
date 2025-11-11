@@ -1,0 +1,14 @@
+spring:
+  r2dbc:
+    url: r2dbc:postgresql://127.0.0.1:5432/banco
+    username: banco
+    password: banco
+  flyway:
+    enabled: true
+    url: jdbc:postgresql://127.0.0.1:5432/banco
+    user: banco
+    password: banco
+
+server:
+  port: 8080
+
